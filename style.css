@@ -1,0 +1,218 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f0fa;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Navigation bar */
+nav {
+    background: #7541a5;
+    padding: 18px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd6ff;
+}
+
+/* Main portfolio */
+body > h1 {
+    text-align: center;
+    color: #7541a5;
+    margin: 35px 0;
+}
+
+h2 {
+    color: #a04cc5;
+    margin: 25px 0 10px;
+    border-bottom: 2px solid #d9a7eb;
+    padding-bottom: 8px;
+}
+
+p {
+    margin: 15px 0;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
+/* Portfolio card */
+body {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #f5f0fa;
+}
+
+h1, h2, p {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+nav {
+    margin-bottom: 30px;
+}
+.portfolio-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    margin-top: 30px;
+}
+.home-btn {
+    display: inline-block;
+    background: #7b3fa1;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.home-btn:hover {
+    background: #572477;
+}
+.profile-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+    border: 4px solid #7b3fa1;
+}
+#home {
+    text-align: center;
+    color: #7b3fa1;
+    margin-top: 25px;
+}
+
+.portfolio-card > p {
+    text-align: center;
+}
+
+.home-btn {
+    display: table;
+    margin: 20px auto;
+}
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.skill-box {
+    background: #7b3fa1;
+    color: white;
+    padding: 20px 35px;
+    border-radius: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    background: #572477;
+    transform: translateY(-5px);
+}
+.project-card {
+    background: #f5edff;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 20px;
+    border-left: 5px solid #7b3fa1;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.project-card h3 {
+    color: #7b3fa1;
+}
+.contact-card {
+    background: #f5edff;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    margin: 20px;
+}
+
+.contact-btn {
+    display: inline-block;
+    background: #7b3fa1;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.contact-btn:hover {
+    background: #572477;
+}
+footer {
+    background: #7b3fa1;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 15px;
+}
+
+footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+@media screen and (max-width: 600px) {
+
+    .portfolio-card {
+        width: 90%;
+        padding: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .skills-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skill-box {
+        width: 70%;
+        text-align: center;
+    }
+
+    .profile-img {
+        width: 120px;
+        height: 120px;
+    }
+}
